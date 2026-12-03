@@ -986,9 +986,6 @@ Figure&nbsp;1: Extracted school and fast-food locations for Lambeth.
 </div>
 <div class="callout-body-container">
 <p>OSM is edited continuously, so the numbers you obtain may differ slightly from those in the text. The query can also fail when the OSM server is busy. If it does, wait a few minutes and try again.</p>
-</div>
-</div>
-</div>
 <p>If the query keeps failing, you can download a prepared copy of the road network instead: <a href="https://github.com/jtvandijk/GEOG0114/raw/refs/heads/master/data/spatial/London-OSM-Roads.RData">[Download]</a>. Save the file in your <code>data/spatial</code> folder and load it:</p>
 <div class="cell styled-output">
 <div class="code-with-filename">
@@ -997,6 +994,9 @@ Figure&nbsp;1: Extracted school and fast-food locations for Lambeth.
 </div>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb26"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb26-1"><a href="#cb26-1" aria-hidden="true" tabindex="-1"></a><span class="co"># load the prepared copy of the osm query</span></span>
 <span id="cb26-2"><a href="#cb26-2" aria-hidden="true" tabindex="-1"></a><span class="fu">load</span>(<span class="st">"data/spatial/London-OSM-Roads.RData"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</div>
 </div>
 </div>
 <p>The returned <code>osm_network</code> object contains a variety of elements with the specified tags. Our next step is to extract the spatial data from this object to create our road network dataset. Specifically, we will extract the edges of the network, which represent the lines of the roads. The nodes, the points where roads start, end or intersect, are created for us when we build the graph in the next step.</p>
